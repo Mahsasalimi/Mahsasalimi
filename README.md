@@ -2,7 +2,7 @@
 
 **Data and BI specialist, product manager and co-founder in Stockholm**
 
-I have eight years of experience in business intelligence and data, across e-commerce, online marketplaces, brokerage, retail and logistics. I turn business questions into clear KPI definitions, governed data models and reporting that people actually use. Today I am also co-founder and product manager at [toyfox](https://toyfox.app), a two-person app and game studio.
+I have been working with data and business intelligence for eight years, in e-commerce, online marketplaces, brokerage, retail and logistics. My work is mostly about understanding what the business needs, agreeing on clear KPIs and building reports that people really use. I am also co-founder and product manager at [toyfox](https://toyfox.app), a small app and game studio that we run as a team of two.
 
 **[Full portfolio on toyfox](https://toyfox.app/en/team/mahsa-salimi/)** · [LinkedIn](https://www.linkedin.com/in/mahsasalimi)
 
@@ -10,25 +10,25 @@ I have eight years of experience in business intelligence and data, across e-com
 
 | Period | Role | Highlights |
 |---|---|---|
-| 2025 to today | Co-founder and Product Manager, [toyfox](https://toyfox.app) | Product discovery, requirements, experience design, testing, release and growth for apps, web tools and games |
-| 2025 to 2026 | Senior Business Intelligence Engineer, SnappMarket | Migrated core ETL from nightly batches to CDC (latency under 15 minutes); performance scorecards for about 4,000 vendors |
-| 2023 to 2025 | Senior Business Intelligence Developer, Farabi Brokerage | Row-level security, a business glossary with finance and compliance, executive dashboards |
-| 2021 to 2023 | Senior Business Intelligence Developer, Digikala | Delivery data model and capacity planning dashboards, supporting a 10% gain in on-time delivery; mentoring |
-| 2018 to 2021 | Business Analyst and BI Developer, BUN Group | Demand forecasting analysis and Power BI dashboards for planning and logistics |
+| 2025 to today | Co-founder and Product Manager, [toyfox](https://toyfox.app) | Working on apps, web tools and games, from the first idea and requirements to design, testing and release |
+| 2025 to 2026 | Senior Business Intelligence Engineer, SnappMarket | Moved the main ETL from nightly loads to CDC, so data is less than 15 minutes old; made performance scorecards for about 4,000 vendors |
+| 2023 to 2025 | Senior Business Intelligence Developer, Farabi Brokerage | Set up row-level security, wrote a business glossary with finance and compliance, built dashboards for senior managers |
+| 2021 to 2023 | Senior Business Intelligence Developer, Digikala | Built a delivery data model and capacity planning dashboards, which helped improve on-time delivery by 10%; mentored juniors |
+| 2018 to 2021 | Business Analyst and BI Developer, BUN Group | Analysed demand forecasts and built Power BI dashboards for planning and logistics teams |
 
 ## Projects
 
 **[Growth analytics: A/B test case study](https://github.com/Mahsasalimi/growth-analytics-ab-case-study)**<br>
-Metric design, power analysis, A/A and simulated A/B testing, funnel analysis and a business case on the public GA4 e-commerce sample. Python and BigQuery SQL.
+A practice case on Google's public GA4 e-commerce data. I defined the metrics, ran an A/A test and a simulated A/B test, looked at the funnel and wrote a business case. Made with Python and BigQuery SQL.
 
 **[Skärgård Charter](https://github.com/Mahsasalimi/skargard-charter)**<br>
-A Power BI report for a fictional boat charter company in the Stockholm archipelago, with light and dark mode and SVG animations. Adapted from the Aurum Jet template by Omar Arrim.
+A Power BI report for an imaginary boat charter company in the Stockholm archipelago. It has light and dark mode and small SVG animations. I built it on the Aurum Jet template by Omar Arrim.
 
 **[ChainSync](https://toyfox.app/en/apps/chainsync/)**<br>
-Delivery operations software for fleets: route planning, dispatch, live status and proof of delivery. My part: product manager for the MVP.
+Software that helps delivery fleets plan routes, send out drivers, follow the status and confirm deliveries. I am the product manager for the first version (MVP).
 
 **[SQL codes and tricks](https://github.com/Mahsasalimi/SQL)**<br>
-A collection of SQL examples, including query performance.
+My SQL examples and notes, including some on making queries faster.
 
 ## Skills
 
