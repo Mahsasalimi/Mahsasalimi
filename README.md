@@ -18,16 +18,16 @@ I have eight years of experience in business intelligence and data, across e-com
 
 ## Projects
 
-**[Growth analytics: A/B test case study](https://github.com/Mahsasalimi/growth-analytics-ab-case-study)**
+**[Growth analytics: A/B test case study](https://github.com/Mahsasalimi/growth-analytics-ab-case-study)**<br>
 Metric design, power analysis, A/A and simulated A/B testing, funnel analysis and a business case on the public GA4 e-commerce sample. Python and BigQuery SQL.
 
-**[Skärgård Charter](https://github.com/Mahsasalimi/skargard-charter)**
+**[Skärgård Charter](https://github.com/Mahsasalimi/skargard-charter)**<br>
 A Power BI report for a fictional boat charter company in the Stockholm archipelago, with light and dark mode and SVG animations. Adapted from the Aurum Jet template by Omar Arrim.
 
-**[ChainSync](https://toyfox.app/en/apps/chainsync/)**
+**[ChainSync](https://toyfox.app/en/apps/chainsync/)**<br>
 Delivery operations software for fleets: route planning, dispatch, live status and proof of delivery. My part: product manager for the MVP.
 
-**[SQL codes and tricks](https://github.com/Mahsasalimi/SQL)**
+**[SQL codes and tricks](https://github.com/Mahsasalimi/SQL)**<br>
 A collection of SQL examples, including query performance.
 
 ## Skills
